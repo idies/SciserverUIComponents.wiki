@@ -10,6 +10,7 @@ We use/assume Bootstrap for UI components such as tabbed panes etc.
 
 Our code is in several JS files in the js/ subfolder. Naming convention: sciserver.<component=name>.js
 
+In some cases the functions take as parameter the ID of a UI component, generally assumed to be a <div>, into which results of the functions are displayed. 
 ### sciserver.keystone.js
 Contains functions for logging in/out to/of keystone single-sign-on service.
 Uses/assumes UI login button the label of which will switch form login -> logout and back.
@@ -20,4 +21,6 @@ Contains functions for querying CasJobs backend in various modes.
 ###sciserver.tables.js
 Uses the DataTables plugin for jQuery to lay out tabular query results in nice, active table.
 
-### sciserver
+### sciserver.python.js
+Should maybe be renamed to sciserver.sciscropt.js.
+Contains functions for sending python scripts to SciScript backend in both synchronous and asynchronous mode. Also has functions for querying the status of jobs identified by their jobId. 
